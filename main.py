@@ -4,8 +4,5 @@ def greet(name):
 
 greet("Student")
 
-Bash
-git add main.py
-git commit -m "Первоначальное создание проекта"
-git log --oneline
+
 
